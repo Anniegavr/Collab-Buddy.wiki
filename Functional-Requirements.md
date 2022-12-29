@@ -1,7 +1,7 @@
 | ##| Requirement | Issue |
 | --| -----------|-------|
 | 01| As a student, I want to be able to add my own skills to my profile, so that teachers and peers would know what I am good at and what interests I have.| [Frontend-Backend-02](https://github.com/Anniegavr/Collab-Buddy/issues/19) [Frontend-Backend-03](https://github.com/Anniegavr/Collab-Buddy/issues/20) |
-| 02| As a teacher, I want to be able to add, see, edit and delete groups and students I teach.| [Frontend-Backend-02](https://github.com/Anniegavr/Collab-Buddy/issues/19) |
+| 02| As a teacher, I want to be able to add, see, edit and delete groups and students I teach.| [Frontend-Backend-02](https://github.com/Anniegavr/Collab-Buddy/issues/19) [Frontend-Backend-04](https://github.com/Anniegavr/Collab-Buddy/issues/21) |
 | 03| As a teacher, I want to be able to negotiate deadlines with other teachers when my deadline overlaps with theirs, so as to be able to release my assignment if I think that the application wrongly restricts me in my work and my assignment is more important and urgent.| [Frontend-Backend-02](https://github.com/Anniegavr/Collab-Buddy/issues/19)|
 | 04| As a teacher, I want to be able to save assignments as drafts when I don't want to publish them right away, so as to be able to plan in advance and adjust the assignments.|[Frontend-Backend-02](https://github.com/Anniegavr/Collab-Buddy/issues/19)|
 | 05| As a teacher, I want to be able to see the free days for the targeted group I want to release an assignment and the number of free hours per day in the calendar widget, so as to see everything that is related to that period in the same activity.|[Frontend-Backend-02](https://github.com/Anniegavr/Collab-Buddy/issues/19)|
