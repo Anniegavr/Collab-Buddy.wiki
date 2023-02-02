@@ -7,6 +7,6 @@ The "init" folder contains the migrations meant to be applied at the very first 
 
 The "migrations" folder shall contain any migrations that follow after the base database structure is applied. Whenever a new migration is created and to be applied, its file's name shall be added to the "migrations.xml" file, following the examples I have already provided with CB01.xml and CB02.xml:
 
-"<include file="./CB-02.xml" relativeToChangelogFile="true"/>"
+`<include file="./CB-02.xml" relativeToChangelogFile="true"/>`
 
 If a migration shouldn't be applied to the DB, the file's name shall be deleted or commented out from the migrations.xml file.
