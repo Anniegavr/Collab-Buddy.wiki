@@ -1,3 +1,9 @@
+## Aspect
+![image](https://user-images.githubusercontent.com/56108881/236635704-5be57fac-1574-48b7-9fc1-7dd1dcfb5a72.png)
+
+The Admin Panel is protected with an extra authentication:
+![image](https://user-images.githubusercontent.com/56108881/236635729-532bb9db-1ec4-4edf-8016-f0c8bed41bae.png)
+
 ## Modelling the user
 Here is how the User as a model is created in the frontend, as User.vue:
 ```
